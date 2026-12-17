@@ -1,0 +1,4 @@
+about this lab: In this lab I checked my VM network with ip addr show, ping and ss.
+I managed background jobs with fg, bg, kill, etc
+and used git to create a repo
+
